@@ -1,0 +1,7 @@
+{
+  "name": "Copy of WiFi Visualized: The Life of a Packet",
+  "description": "An interactive deep-dive into how WiFi and networking work, featuring real-time simulations and engineering insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
